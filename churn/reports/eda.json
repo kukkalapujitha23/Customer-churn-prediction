@@ -1,0 +1,103 @@
+{
+  "customers": 7043,
+  "churn_rate": 0.2653698707936959,
+  "avg_tenure": 32.37114865824223,
+  "avg_monthly": 64.76169246059918,
+  "groups": {
+    "Contract": [
+      {
+        "label": "Month-to-month",
+        "rate": 0.4270967741935484,
+        "count": 3875
+      },
+      {
+        "label": "One year",
+        "rate": 0.11269517990495587,
+        "count": 1473
+      },
+      {
+        "label": "Two year",
+        "rate": 0.02831858407079646,
+        "count": 1695
+      }
+    ],
+    "InternetService": [
+      {
+        "label": "DSL",
+        "rate": 0.1895910780669145,
+        "count": 2421
+      },
+      {
+        "label": "Fiber optic",
+        "rate": 0.4189276485788114,
+        "count": 3096
+      },
+      {
+        "label": "No",
+        "rate": 0.07404980340760157,
+        "count": 1526
+      }
+    ],
+    "PaymentMethod": [
+      {
+        "label": "Bank transfer (automatic)",
+        "rate": 0.16709844559585493,
+        "count": 1544
+      },
+      {
+        "label": "Credit card (automatic)",
+        "rate": 0.15243101182654403,
+        "count": 1522
+      },
+      {
+        "label": "Electronic check",
+        "rate": 0.4528541226215645,
+        "count": 2365
+      },
+      {
+        "label": "Mailed check",
+        "rate": 0.19106699751861042,
+        "count": 1612
+      }
+    ],
+    "TenureGroup": [
+      {
+        "label": "0-12",
+        "rate": 0.47438243366880145,
+        "count": 2186
+      },
+      {
+        "label": "13-24",
+        "rate": 0.287109375,
+        "count": 1024
+      },
+      {
+        "label": "25-48",
+        "rate": 0.2038895859473024,
+        "count": 1594
+      },
+      {
+        "label": "49+",
+        "rate": 0.09513175524787852,
+        "count": 2239
+      }
+    ],
+    "TechSupport": [
+      {
+        "label": "No",
+        "rate": 0.4163547365390153,
+        "count": 3473
+      },
+      {
+        "label": "No internet service",
+        "rate": 0.07404980340760157,
+        "count": 1526
+      },
+      {
+        "label": "Yes",
+        "rate": 0.15166340508806261,
+        "count": 2044
+      }
+    ]
+  }
+}

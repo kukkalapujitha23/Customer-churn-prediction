@@ -1,0 +1,115 @@
+{
+  "best_model": "XGBoost",
+  "threshold": 0.3543930947780609,
+  "best_params": {
+    "colsample_bytree": 0.7554709158757928,
+    "learning_rate": 0.022544116997360492,
+    "max_depth": 2,
+    "n_estimators": 379,
+    "subsample": 0.7427013306774357
+  },
+  "comparison": [
+    {
+      "model": "Logistic Regression",
+      "cv_auc": 0.8459284054036307,
+      "cv_auc_std": 0.011509176057612222,
+      "cv_pr_auc": 0.6629951977912751,
+      "tuned_auc": 0.8459752653441323
+    },
+    {
+      "model": "Decision Tree",
+      "cv_auc": 0.8306968284442837,
+      "cv_auc_std": 0.011278515538302475,
+      "cv_pr_auc": 0.6181244232236276,
+      "tuned_auc": 0.8324945251596688
+    },
+    {
+      "model": "Random Forest",
+      "cv_auc": 0.8441697983634471,
+      "cv_auc_std": 0.00975698429830834,
+      "cv_pr_auc": 0.6575264160223935,
+      "tuned_auc": 0.847731905030703
+    },
+    {
+      "model": "Gradient Boosting",
+      "cv_auc": 0.8456821789861587,
+      "cv_auc_std": 0.011624898707603862,
+      "cv_pr_auc": 0.658073090432389,
+      "tuned_auc": 0.8490334510873595
+    },
+    {
+      "model": "XGBoost",
+      "cv_auc": 0.8460816582450452,
+      "cv_auc_std": 0.009591412236024267,
+      "cv_pr_auc": 0.6634418982373643,
+      "tuned_auc": 0.8500319904982486
+    }
+  ],
+  "test": {
+    "auc": 0.8463419359838797,
+    "accuracy": 0.7828246983676366,
+    "precision": 0.5708333333333333,
+    "recall": 0.732620320855615,
+    "f1": 0.6416861826697893,
+    "confusion": [
+      [
+        829,
+        206
+      ],
+      [
+        100,
+        274
+      ]
+    ]
+  },
+  "importance": [
+    {
+      "feature": "Contract",
+      "value": 0.659162889122963
+    },
+    {
+      "feature": "tenure",
+      "value": 0.45792172313388435
+    },
+    {
+      "feature": "InternetService",
+      "value": 0.27670970919728277
+    },
+    {
+      "feature": "OnlineSecurity",
+      "value": 0.2374087260365486
+    },
+    {
+      "feature": "TechSupport",
+      "value": 0.17124916744232177
+    },
+    {
+      "feature": "PaymentMethod",
+      "value": 0.1563858776241541
+    },
+    {
+      "feature": "PaperlessBilling",
+      "value": 0.12463730581104755
+    },
+    {
+      "feature": "MonthlyCharges",
+      "value": 0.11942845137580298
+    },
+    {
+      "feature": "AvgMonthlySpend",
+      "value": 0.10938660524599254
+    },
+    {
+      "feature": "MultipleLines",
+      "value": 0.10071517846733331
+    },
+    {
+      "feature": "TotalCharges",
+      "value": 0.08549119380535558
+    },
+    {
+      "feature": "OnlineBackup",
+      "value": 0.07026923326402902
+    }
+  ]
+}
